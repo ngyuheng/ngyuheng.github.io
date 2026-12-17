@@ -1,0 +1,38 @@
+{
+    "title": "Engineering Projects",
+    "description": "Click and drag to rotate the 3D models of the engineering projects. More information about each project can be found by clicking on the top-right button.",
+    "projects": [
+        {
+            "name": "ZizhuoPad",
+            "description": "Built as a birthday gift for a friend, this Macropad uses an STM32F103C8T6 microcontroller and is programmed in C. The project was a collaboration between two friends, with my contributions focusing on PCB design, firmware development, and the creation of a custom keymapping application for the Macropad.",
+            "glb_model": "/src/models/pad.glb",
+            "glb_model_description": "Model of the Macropad's PCB",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "/blogs/zizhuopad"
+        },
+        {
+            "name": "RC Ship",
+            "description": "[In progress]\n\nInspired by a friend's drone project, this project involves designing a 3D-printed ship running on an STM32F103C8T6 that can be controlled using a DualShock 4 controller via Bluetooth with an ESP32.",
+            "glb_model": "/src/models/ship.glb",
+            "glb_model_description": "Rough model of the ship",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "/blogs/rc-ship"
+        },
+        {
+            "name": "Digital Clock",
+            "description": "Designed as part of Hack Club's Stasis Hackathon, this uses an Arduino Nano to control a simple 7-segment display to display the time. The project was endorsed by Hack Club.",
+            "glb_model": "/src/models/clock.glb",
+            "glb_model_description": "Model of the PCB of the digital clock",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "/blogs/digital-clock"
+        },
+        {
+            "name": "Cansat",
+            "description": "Designed as part of a wider project at DSO National Laboratories, this project involves designing a Cansat that can be launched into the air and collect data on its descent using a parachute release mechanism.",
+            "glb_model": "/src/models/cansat.glb",
+            "glb_model_description": "Cansat's casing (excluding the parachute release mechanism)",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "/src/files/CanSat.pdf"
+        }
+    ]
+}

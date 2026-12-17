@@ -1,0 +1,31 @@
+{
+    "hero": {
+        "title": "Ng Yu Heng",
+        "subtitle": "Passionate about Science and Technology, hoping to work in Research and Engineering",
+        "buttonText": "View My Work",
+        "buttonClass": "button-black",
+        "buttonFunction": "scrollToNavigation()",
+        "subSubtitle": "18 • Singapore"
+    },
+
+    "navigation": {
+        "links": [
+            { "name": "About Me", "url": "/about", "description": "A quick introduction of myself", "image_url": "/src/images/about.png", "image_width": "40%", "image_description": "Roboverse Champions" },
+            { "name": "Engineering Projects", "url": "/engineering", "description": "My engineering projects", "image_url": "/src/images/engineering.png", "image_width": "50%", "image_description": "Rendering of an electronics enclosure for a CanSat" },
+            { "name": "Software Projects", "url": "/software", "description": "My software projects", "image_url": "/src/images/software.png", "image_width": "45%", "image_description": "Occupancy grid of simulated drone environment" },
+            { "name": "Research", "url": "/research", "description": "My research work", "image_url": "/src/images/research.png", "image_width": "47.5%", "image_description": "Bi₂WO₆ microswimmer under SEM" }
+        ],
+        "logo_url": "/src/icons/logo.svg",
+        "logo_function": "scrollToHero()",
+        "nav_title": "Navigation Menu",
+        "nav_description": "Navigation menu for the website",
+        "nav_redirect_icon_url": "/src/icons/open.svg"
+    },
+
+    "footer": {
+        "text": "© 2024 Ng Yu Heng. All rights reserved.",
+        "links": [
+            { "name": "GitHub", "url": "https://github.com/ngyuh" }
+        ]
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "title": "Research",
+    "description": "A selection of research projects.",
+    "projects": [
+        {
+            "name": "Optimised Numerical Methods for the Computation of Particles in Fusion Hotspots and Particle Interactions in Magnetized Liner Inertial Fusion (MagLIF)",
+            "description": "This project proposes a novel approach to optimising the computation of particle interactions in fusion hotspots and in Magnetized Liner Inertial Fusion (MagLIF) by using the Barnes Hut Algorithm originally developed for astrophysics simulations.",
+            "image_url": "/src/images/optimised.png",
+            "image_description": "Coulomb Explosion of a cluster of particles in a fusion hotspot",
+            "file_url": "/src/files/MagLIF.pdf",
+            "redirect_icon": "/src/icons/open.svg"
+        },
+        {
+            "name": "Synthesising and Comparing the Microplastic Degradation Efficiencies of Magnetically Removable Bismuth Based Microswimmers",
+            "description": "\nThis project focuses on a modified synthesis and subsequent characterization of magnetically removable self-propelling BiVO4 and Bi2WO6 microswimmers and their efficiency in degrading microplastics via Advanced Oxidative Processes.",
+            "image_url": "/src/images/research.png",
+            "image_description": "Bi₂WO₆ microswimmers under a scanning electron microscope",
+            "file_url": "/src/files/Microswimmers.pdf",
+            "redirect_icon": "/src/icons/open.svg"
+        },
+        {
+            "name": "Optimisation of Continuous Development from Flatsat to 3D Cubesat – A Novel Over-the-Air Solution",
+            "description": "This research validates the use of Over-The-Air (OTA) reprogramming and debugging to eliminate the need to deconstruct working hardware, thus eliminating points of failure, and significantly decreasing development time while keeping costs low.",
+            "image_url": "/src/images/cubesat.png",
+            "image_description": "CubeSat Design",
+            "file_url": "/src/files/Cubesat.pdf",
+            "redirect_icon": "/src/icons/open.svg"
+        },
+        {
+            "name": "Design and Development of a Remotely Reprogrammable CanSat for Rapid Mission Iteration",
+            "description": "This project designs a small satellite in the CanSat form factor that can be remotely reprogrammed without the need to deconstruct the hardware, allowing for rapid mission iteration. The CanSat is designed to collect data on its descent using a parachute release mechanism.",
+            "image_url": "/src/images/engineering.png",
+            "image_description": "Cross-section of the CanSat",
+            "file_url": "/src/files/CanSat.pdf",
+            "redirect_icon": "/src/icons/open.svg"
+        }
+    ]
+}

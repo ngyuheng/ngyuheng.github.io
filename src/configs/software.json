@@ -1,0 +1,30 @@
+{
+    "title": "Software Projects",
+    "description": "List of my software projects in the past year",
+    "projects": [
+        {
+            "name": "Brainhack Roboverse",
+            "description": "The goal of the competition was to design algorithms to to search for barrels in a simulated environment. For the finals, algorithms were designed to control physical drones to land on landing pads.",
+            "image_url": "/src/images/roboverse.jpeg",
+            "image_description": "Simulated drone detecting a yellow barrel",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "https://github.com/SoWhatTheTeamNameGonBe/Brainhack-RoboVerse-Qualifiers"
+        },
+        {
+            "name": "WhatsApp Sumamriser",
+            "description": "Inspired by Google Chat Summariser, this project can read WhatsApp texts, then use Google Gemini to obtain a summary of the texts. (Note: WhatsApp has subsequently implemented its own text summariser)",
+            "image_url": "/src/images/whatsapp_summariser.png",
+            "image_description": "Open Graph image of the repository",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "https://github.com/ngyuheng/whatsapp-summariser"
+        },
+        {
+            "name": "Question Selector",
+            "description": "Too many questions but not enough time. This project, built using Python and Tkinter, allows users to select a specified number of questions from a pool of questions. While one can use a random number generator to select questions, the app can be launched on startup and minimises distractions by reducing the need to go online.",
+            "image_url": "/src/images/question_selector.png",
+            "image_description": "Screenshot of the Question Selector app",
+            "redirect_icon": "/src/icons/open.svg",
+            "redirect_url": "https://github.com/ngyuheng/Question-Selector"
+        }
+    ]
+}

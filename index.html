@@ -1,266 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ng Yu Heng</title>
-    <script src="src/script/index.js"></script>
-    <script src="src/script/theme.js"></script>
-    <link rel="stylesheet" href="src/styles/style.css">
+    <script src="/src/script/startup.js"></script>
+    <script src="/src/script/buttons.js"></script>
+    <link rel="stylesheet" href="/src/styles/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="src/icons/logo.ico">
-
-<body class="root">
+    <link rel="icon" type="image/x-icon" href="/src/icons/logo.ico">
+</head>
+<body>
     <header>
-        <div class="header-content">
-            <button class="header-button" onclick="scrollToHero()"><h1>Ng Yu Heng</h1></button>
-        </div>
+        <div class="header-content" id="header-content"></div>
         <nav>
             <div>
-                <div class="nav-content">
-                    <Button class="nav-button" onclick="scrollToProjects()">
-                        Projects
-                    </Button>
-                    <Button class="nav-button" onclick="scrollToResearch()">
-                        Research
-                    </Button>
-                    <Button class="nav-button" onclick="scrollToAchievements()">
-                        Achievements
-                    </Button>
-                    <Button class="nav-button" onclick="toggleDarkMode()">
-                        <img class="toggle-icon" src="src/icons/dark-mode.svg" alt="Toggle Dark Mode">
-                    </Button>
-                </div>
+                <div class="nav-content" id="nav-content"></div>
             </div>
         </nav>
     </header>
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Ng Yu Heng</h1>
-                <p>Student passionate about Science and Technology, hoping to work in Research and Engineering</p>
-                <div>
-                    <button class="button-black" onclick="scrollToProjects()">
-                        View My Work
-                    </button>
-                </div>
-                <div class="skills">
-                    17 • Singapore • Hwa Chong Institution
-                </div>
-            </div>
-        </section>
 
-        <section class="content-section projects">
-            <div>
-                <h1>Projects</h1>
-                <p>A selection of some of my projects across various domains.</p>
-                <div class="row project-row row-1">
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Whatsapp Summariser</h2>
-                            <a href="https://github.com/ngyuheng/whatsapp-summariser" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
+    <section class="hero">
+        <div id="hero" class="hero-content"></div>
+    </section>
 
-                        <p>This project was designed to simplify the process of reading WhatsApp messages. Inspired by Google Chat Summariser, this project can read WhatsApp texts, then use Google Gemini' to obtain a summary of the texts.</p>
-                        <div class="badges">
-                            <span class="badge">Web-scraping</span>
-                            <span class="badge">Artificial Intelligence</span>
-                        </div>
-                    </div>
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>UART Driver for Arduino ATMega</h2>
-                            <a href="https://github.com/turb0space/UART" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-
-                        <p>Initially part of a larger project, this project is a template reusable for future projects, for when there is a need for serial communication between the microcontroller and another device via the TX/RX 1 pins.</p>
-                        <div class="badges">
-                            <span class="badge">Hardware Driver</span>
-                            <span class="badge">Microcontroller</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="row project-row row-2">
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Manim Animation</h2>
-                            <a href="https://github.com/ngyuheng/Science-Alternative-Assessment" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-                        <p>This project was a delve into mathematical visualisation, and an opportunity to explain physical and mathematical concepts visually using a structured API called Manim.</p>
-                        <div class="badges">
-                            <span class="badge">Python</span>
-                            <span class="badge">Object Oriented Programming</span>
-                        </div>
-                    </div>
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Smart Water Tap Webapp</h2>
-                            <a href="https://smartwatertap.netlify.app/" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-                        <p>Initially part of a friend's project, this web application is a quick mockup of a potential app to track water usage. The app allows connection to an Arduino UNO's serial interface for real-time data monitoring.</p>
-                        <div class="badges">
-                            <span class="badge">Web Development</span>
-                            <span class="badge">Microcontroller</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="content-section research">
-            <div>
-                <h1>Research</h1>
-                <p>A selection of some of my research work across various fields of study.</p>
-                <div class="row research-row row-1">
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Synthesis and Properties of Chitin-Derived Hydrogels</h2>
-                            <a href="/src/files/Hydrogel.pdf" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-
-                        <p>This research focuses on the synthesis and characterization of a hydrogel derived from chitin which was obtained from crabs. The hydrogel's ability to adsorb heavy metal ions and various dyes from water was also investigated.</p>
-                        <div class="badges">
-                            <span class="badge">Organic Chemistry</span>
-                            <span class="badge">Environmental Science</span>
-                        </div>
-                    </div>
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Optimised Numerical Methods for the Computation of Particles in Fusion Hotspots and Particle Interactions in Magnetized Liner Inertial Fusion (MagLIF)</h2>
-                            <a href="/src/files/MagLIF.pdf" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-
-                        <p>This project proposes a novel approach to optimising the computation of particle interactions in fusion hotspots and in Magnetized Liner Inertial Fusion (MagLIF). Using the Barnes Hut Algorithm, a more efficient method for simulating these interactions was introduced.</p>
-                        <div class="badges">
-                            <span class="badge">Plasma Physics</span>
-                            <span class="badge">Particle Physics</span>
-                            <span class="badge">Computational Physics</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="row research-row row-2">
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Synthesising and Comparing the Microplastic Degradation Efficiencies of Magnetically Removable Bismuth Based Microswimmers</h2>
-                            <a href="/src/files/Microswimmers.pdf" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-
-                        <p>This research focuses on a modified synthesis and subsequent characterization of magnetically removable self-propelling BiVO4 and Bi2WO6 microswimmers and their efficiency in degrading microplastics via Advanced Oxidative Processes.</p>
-                        <div class="badges">
-                            <span class="badge">Materials Science</span>
-                            <span class="badge">Environmental Science</span>
-                            <span class="badge">Inorganic Chemistry</span>
-                        </div>
-                    </div>
-                    <div class="card project-card">
-                        <span class="project-title">
-                            <h2>Optimisation of Continuous Development from Flatsat to 3D Cubesat – A Novel Over-the-Air Solution</h2>
-                            <a href="/src/files/Cubesat.pdf" target="_blank">
-                                <img src="src/icons/open.svg" alt="Open Icon">
-                            </a>
-                        </span>
-
-                        <p>This research validates the use of Over-The-Air (OTA) reprogramming and debugging to eliminate the need to deconstruct working hardware, thus eliminating points of failure, and significantly decreasing development time while keeping costs low.</p>
-                        <div class="badges">
-                            <span class="badge">Electrical Engineering</span>
-                            <span class="badge">Software Engineering</span>
-                            <span class="badge">Embedded Systems</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="content-section achievements">
-            <div>
-                <h1>Achievements</h1>
-                <p>A list of my achievements in school and beyond.</p>
-                <div class="row row-1">
-                    <div class="card">
-                        <h2>Achievements in 2021</h2>
-                        <ul>
-                            <li><p>Top in Level: English Language and Literature</p></li>
-                            <li><p>Annie Tan (Mrs Wan Boo Sow) Bilingual Award</p></li>
-                        </ul>
-                    </div>
-                    <div class="card">
-                        <h2>Achievements in 2022</h2>
-                            <ul>
-                                <li><p>Sentinel Challenge: 3rd Place Invitational</p></li>
-                                <li><p>Student's Council: Junior Councillor</p></li>
-                            </ul>
-                    </div>
-                    <div class="card">
-                        <h2>Achievements in 2023</h2>
-                        <ul>
-                            <li><p>A*STAR Science Awards (Upper Secondary)</p></li>
-                            <li><p>Singapore Youth Festival (Concert Band): Distinction</p></li>
-                            <li><p>ESIS (Secondary 3) Award</p></li>
-                            <li><p>Ong Teng Cheong Leadership Certification Programme</p></li>
-                            <li><p>Youth Science Conference 2023: Merit</p></li>
-                            <li><p>International Conference on Plasma Science and Applications: Best Contribution in Group Award</p></li>
-                            <li><p>International Conference on Plasma Science and Applications: Best Presentation Award</p></li>
-                            <li><p>Student's Council: Councillor</p></li>
-                            <li><p>Science Mentorship Programme: Participant</p></li>
-                            <li><p>Hwa Chong Institution Military Band: Student Conductor</p></li>
-                            <li><p>Research Collaboration: Academies of Loudoun (Virginia, USA)</p></li>
-                        </ul>
-                    </div>
-                    <div class="card">
-                        <h2>Achievements in 2024</h2>
-                        <ul>
-                            <li><p>Singapore Science and Engineering Fair: Gold</p></li>
-                            <li><p>Singapore Science and Engineering Fair: SAAS Special Award</p></li>
-                            <li><p>Asia Pacific Band Festival: Gold</p></li>
-                            <li><p>16th Singapore National Crystal Growing Challenge: Largest Crystal</p></li>
-                            <li><p>The Queen's Commonwealth Essay Competition: Bronze</p></li>
-                            <li><p>Sieberrsec CTF: 4th Place</p></li>
-                            <li><p>Singapore Physics League: Bronze</p></li>
-                            <li><p>自强不息 award</p></li>
-                            <li><p>Outstanding Student Award</p></li>
-                            <li><p>All Rounded Excellence Award</p></li>
-                            <li><p>Hwa Chong Institution Military Band: Student Conductor</p></li>
-                            <li><p>Hwa Chong Institution Junior Science Research Camp: Overall Organising Secretary</p></li>
-                            <li><p>0xDEADBEEF (CTSS-HCI Computing Exchange Programme): Organising Team</p></li>
-                            <li><p>DSO National Laboratories: Intern</p></li>
-                        </ul>
-                    </div>
-                    <div class="card">
-                        <h2>Achievements in 2025</h2>
-                        <ul>
-                            <li><p>Singapore Science and Engineering Fair: Silver</p></li>
-                            <li><p>Science and Math Talent Programme</p></li>
-                            <li><p>Hwa Chong Institution Symphonic Band: Quartermaster</p></li>
-                            <li><p>DSTA Scholarship</p></li>
-                            <li><p>DSTA Brainhack 2025: Spacecube Participant</p></li>
-                            <li><p>Project Phoenix: Admin IC</p></li>
-                            <li><p>Centre for Science Research & Talent Development: Participant</p></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>Made with HTML & CSS - Last Updated: 22/8/2025</p>
-    </footer>
+    <section class="navigation">
+        <div id="navigation" class="navigation-content content-section"></div>
+    </section>
 </body>
-
 </html>

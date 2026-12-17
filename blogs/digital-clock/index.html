@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!-- saved from url=(0061)https://stasis.hackclub.com/explore/cmnidlsfk00s201np13lss22k -->
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'nonce-YmFja3VwLW5vdGljZQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://stasis.hackclub.com; font-src 'self' data: https://stasis.hackclub.com https://fonts.gstatic.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<style>
+    #backup-notice {
+        position: fixed;
+        top: var(--portfolio-header-height, 64px);
+        left: 50%;
+        transform: translateX(-50%);
+        width: min(32rem, calc(100vw - 2rem));
+        border: 1px solid #8b7357;
+        padding: 1.5rem;
+        color: #2b2418;
+        background: #f5efe3;
+        font: 16px/1.5 system-ui, sans-serif;
+    }
+
+    #backup-notice::backdrop {
+        background: linear-gradient(
+            to bottom,
+            transparent 0 var(--portfolio-header-height, 64px),
+            rgb(20 15 10 / 65%) var(--portfolio-header-height, 64px)
+        );
+    }
+
+    #backup-notice h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1.25rem;
+    }
+
+    #backup-notice a {
+        color: #a64b13;
+    }
+
+    #backup-notice button {
+        margin-top: 1rem;
+        border: 0;
+        padding: 0.6rem 1rem;
+        color: white;
+        background: #a64b13;
+        cursor: pointer;
+    }
+</style>
+<script nonce="YmFja3VwLW5vdGljZQ==">
+    document.addEventListener("DOMContentLoaded", () => {
+        document.head.querySelectorAll('link[rel~="icon"]').forEach((icon) => icon.remove());
+
+        const favicon = document.createElement("link");
+        favicon.rel = "icon";
+        favicon.type = "image/x-icon";
+        favicon.href = "../../src/icons/logo.ico";
+        document.head.appendChild(favicon);
+
+        const pageStyles = document.createElement("style");
+        pageStyles.textContent = `
+            @font-face {
+                font-family: departureMono;
+                src: url("https://stasis.hackclub.com/_next/static/media/DepartureMono_Regular-s.p.19g5pztr39cie.woff2") format("woff2");
+                font-display: swap;
+            }
+
+            .font-mono {
+                font-family: departureMono, "Courier New", monospace !important;
+            }
+
+            .min-h-screen {
+                background-color: #DAD2BF;
+                background-image: linear-gradient(#DAD2BF99, #DAD2BF99), url("https://stasis.hackclub.com/noise-smooth.png") !important;
+            }
+        `;
+        document.head.appendChild(pageStyles);
+
+        const portfolioStylesheet = document.createElement("link");
+        portfolioStylesheet.rel = "stylesheet";
+        portfolioStylesheet.href = "../../src/styles/style.css";
+        document.head.appendChild(portfolioStylesheet);
+
+        const portfolioFont = document.createElement("link");
+        portfolioFont.rel = "stylesheet";
+        portfolioFont.href = "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap";
+        document.head.appendChild(portfolioFont);
+
+        const portfolioHeader = document.createElement("header");
+        portfolioHeader.innerHTML = `
+            <div class="header-content" id="header-content"></div>
+            <nav>
+                <div>
+                    <div class="nav-content" id="nav-content"></div>
+                </div>
+            </nav>
+        `;
+        portfolioHeader.dataset.navigationConfig = JSON.stringify({
+            navigation: {
+                logo_url: "../../src/icons/logo.svg",
+                links: [
+                    { name: "About Me", url: "/about" },
+                    { name: "Engineering Projects", url: "/engineering" },
+                    { name: "Software Projects", url: "/software" },
+                    { name: "Research", url: "/research" }
+                ]
+            }
+        });
+        document.body.insertBefore(portfolioHeader, document.body.firstChild);
+
+        const updateHeaderHeight = () => {
+            const headerHeight = Math.ceil(portfolioHeader.getBoundingClientRect().height);
+            document.documentElement.style.setProperty("--portfolio-header-height", `${headerHeight}px`);
+        };
+        window.addEventListener("resize", updateHeaderHeight);
+
+        const showBackupNotice = () => {
+            updateHeaderHeight();
+            const notice = document.createElement("dialog");
+            notice.id = "backup-notice";
+            notice.setAttribute("aria-labelledby", "backup-notice-title");
+            notice.innerHTML = `
+                <h2 id="backup-notice-title">Backup copy</h2>
+                <p>This page is a saved backup in case the original page is ever removed.</p>
+                <p><a href="https://stasis.hackclub.com/explore/cmnidlsfk00s201np13lss22k" target="_blank" rel="noopener noreferrer">Visit the original page on Stasis</a></p>
+                <button type="button">Continue to backup</button>
+            `;
+            document.body.appendChild(notice);
+            notice.querySelector("button").addEventListener("click", () => notice.close());
+            notice.showModal();
+        };
+        document.addEventListener("portfolio-header-ready", showBackupNotice, { once: true });
+
+        const blogStartup = document.createElement("script");
+        blogStartup.src = "../../blogs/startup.js";
+        blogStartup.nonce = "YmFja3VwLW5vdGljZQ==";
+        document.body.appendChild(blogStartup);
+    });
+</script><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="preload" as="image" href="./Digital Clock by ngyuheng08 _ Stasis_files/stasis-logo.svg"><link rel="stylesheet" href="./Digital Clock by ngyuheng08 _ Stasis_files/0x7q13o531pnk.css" data-precedence="next"><link rel="stylesheet" href="./Digital Clock by ngyuheng08 _ Stasis_files/1rhrv_14p3tq-.css" data-precedence="next"><meta name="msapplication-navbutton-color" content="#C4B9A2"><meta name="apple-mobile-web-app-status-bar-style" content="#C4B9A2"><style type="text/css" data-styled-jsx="">@keyframes flash{0%{opacity:1}to{opacity:0}}.flash-overlay{animation:1s ease-out forwards flash}@keyframes flashLanding{0%{opacity:.35}to{opacity:0}}.flash-landing-overlay{animation:2.5s ease-out forwards flashLanding}</style><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#C4B9A2"><title>Digital Clock by ngyuheng08 | Stasis</title><meta name="description" content="A simple digital clock that shows the time."><meta name="keywords" content="hackathon,hardware,high school,Austin TX,Hack Club,electronics,PCB,maker,engineering,STEM"><meta name="robots" content="index, follow"><link rel="canonical" href="https://stasis.hackclub.com/explore/cmnidlsfk00s201np13lss22k"><meta property="og:title" content="Digital Clock by ngyuheng08 | Stasis"><meta property="og:description" content="A simple digital clock that shows the time."><meta property="og:site_name" content="Stasis"><meta property="og:image" content="https://stasis.hackclub-assets.com/images/1775286486763-8kdqku.png"><meta property="og:type" content="article"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Digital Clock by ngyuheng08 | Stasis"><meta name="twitter:description" content="A simple digital clock that shows the time."><meta name="twitter:image" content="https://stasis.hackclub-assets.com/images/1775286486763-8kdqku.png"><link rel="stylesheet" href="./Digital Clock by ngyuheng08 _ Stasis_files/0r_o4s76_gq9p.css"></head><body class="antialiased o06lia_variable PcZKXa_variable OR6_6a_variable cEXHzq_variable"><div hidden=""></div><script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Stasis","description":"A High School Hardware Hackathon in Austin, TX. Build hardware projects, earn badges, and qualify for up to $300 in funding.","startDate":"2025-05-15","endDate":"2025-05-18","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Austin, TX","address":{"@type":"PostalAddress","addressLocality":"Austin","addressRegion":"TX","addressCountry":"US"}},"organizer":{"@type":"Organization","name":"Hack Club","url":"https://hackclub.com"},"url":"https://stasis.hackclub.com","image":"https://stasis.hackclub.com/og-image.jpg","audience":{"@type":"EducationalAudience","educationalRole":"student"},"isAccessibleForFree":true,"typicalAgeRange":"13-18"}</script><!--$--><div class="min-h-screen bg-[linear-gradient(#DAD2BF99,#DAD2BF99),url(/noise-smooth.png)] font-mono relative overflow-hidden"><div class="pl-3 pr-6 py-2 flex items-center justify-between border-b border-cream-400"><div class="flex items-center gap-4"><a class="hover:opacity-80 transition-opacity" href="https://stasis.hackclub.com/"><img src="./Digital Clock by ngyuheng08 _ Stasis_files/stasis-logo.svg" alt="Stasis" class="h-10 w-auto"></a><a class="text-sm uppercase tracking-wider text-brown-800 hover:text-orange-500 transition-colors" href="https://stasis.hackclub.com/explore">Explore</a></div><button class="bg-orange-500 hover:bg-orange-400 px-4 py-1.5 text-sm uppercase tracking-wider text-white font-medium transition-colors cursor-pointer">Sign In</button></div><div class="max-w-7xl mx-auto px-4 py-8"><!--$--><!--/$--><div><a class="inline-flex items-center gap-1 text-brown-800 hover:text-orange-500 text-sm mb-4 transition-colors" href="https://stasis.hackclub.com/explore"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Back to Explore</a><div class="bg-cream-100 border-2 border-cream-400 p-6 mb-6"><div class="aspect-video max-h-64 overflow-hidden border border-cream-400 mb-4 bg-cream-100"><img alt="" class="w-full h-full object-cover" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775286486763-8kdqku.png"></div><div class="flex items-start justify-between gap-4 mb-4"><div><h1 class="text-brown-800 text-2xl uppercase tracking-wide mb-2">Digital Clock</h1><div class="flex items-center gap-3 text-sm"><a class="flex items-center gap-2 hover:text-orange-500 transition-colors" href="https://stasis.hackclub.com/dashboard/profile/5Y3jfitOenVZt8ZqR5A8T40KNGPXJmHT"><img alt="" class="w-6 h-6 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800">ngyuheng08</span></a><span class="text-cream-600">•</span><span class="text-cream-600">6 journal entries</span><span class="text-cream-600">•</span><span class="text-cream-600">Started Apr 3, 2026</span></div></div><div class="flex items-center gap-2 flex-shrink-0 flex-wrap justify-end"></div></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit]" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>A simple digital clock that shows the time.</p></div></div><div class="mt-4 pt-4 border-t border-cream-400"><p class="text-cream-600 text-xs uppercase mb-2">Earned Badges</p><div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs bg-green-100 border border-green-500 text-green-700">I2C</span><span class="px-2 py-1 text-xs bg-green-100 border border-green-500 text-green-700">CAD</span></div></div><div class="mt-4 pt-4 border-t border-cream-400"><a href="https://github.com/ngyuheng/digital-clock" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-orange-500 hover:text-orange-400 text-sm"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>View on GitHub</a></div></div><div class="bg-cream-100 border-2 border-cream-400 p-6"><h2 class="text-brown-800 text-xl uppercase tracking-wide mb-4">Journal</h2><div class="relative"><div class="absolute left-4 top-0 bottom-0 w-px bg-cream-400"></div><div class="space-y-4"><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-green-500/20 border border-green-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-600"><polyline points="20 6 9 17 4 12"></polyline></svg></div></div><div class="bg-cream-100 border p-4 border-green-600/50"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/default_slack.png"><span class="text-brown-800 text-sm font-medium">CAN</span><span class="text-sm text-green-600">approved build</span></div><span class="text-cream-600 text-xs">Jun 10, 2026</span></div><div class="mt-2 wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Good work soldering and building!</p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-yellow-500/20 border border-yellow-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-yellow-500"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div></div><div class="bg-cream-100 border border-yellow-500/50 p-4"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-yellow-500 text-sm">submitted build for review</span></div><span class="text-cream-600 text-xs">Apr 18, 2026</span></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-blue-100 border border-blue-500 text-blue-700">BUILD</span><span class="text-brown-800 text-sm">0.5/0.5h approved</span></div><span class="text-cream-600 text-xs">Apr 18, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Managed to fit it in. Clock works as intended :)</p>
+<p>Just needed to really force in the display. Difficult to get the time exactly set since it takes time for the code to compile and be flashed onto the mcu. But a one minute lag is not that problematic.</p>
+<p><img alt="1000159088" src="./Digital Clock by ngyuheng08 _ Stasis_files/1776519627991-mukaze.jpg"></p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-blue-100 border border-blue-500 text-blue-700">BUILD</span><span class="text-brown-800 text-sm">2/2h approved</span></div><span class="text-cream-600 text-xs">Apr 18, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Tried to assemble the whole clock, but realised that there isn't a good way to move the LED between the supports and the front facing wall of the case.</p>
+<p>Screw hole sizes are also wrong.</p>
+<p>Will need to reprint the case, but I'll wait for when my other project's CAD model is done before I send both for 3D printing.</p>
+<p><img alt="1000159011" src="./Digital Clock by ngyuheng08 _ Stasis_files/1776448297801-fy0t0t.jpg"></p>
+<p>Otherwise, finished soldering everything and did some basic testing of the code. Everything seems to be in order.</p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-green-500/20 border border-green-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-green-600"><polyline points="20 6 9 17 4 12"></polyline></svg></div></div><div class="bg-cream-100 border p-4 border-green-600/50"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/default_slack.png"><span class="text-brown-800 text-sm font-medium">alex (p variant)</span><span class="text-sm text-green-600">approved design</span></div><span class="text-cream-600 text-xs">Apr 9, 2026</span></div><div class="mt-2 wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Awesome project!</p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-yellow-500/20 border border-yellow-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-yellow-500"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div></div><div class="bg-cream-100 border border-yellow-500/50 p-4"><div class="flex items-center justify-between"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-yellow-500 text-sm">submitted design for review</span></div><span class="text-cream-600 text-xs">Apr 4, 2026</span></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-purple-100 border border-yellow-500 text-purple-700">DESIGN</span><span class="text-brown-800 text-sm">3.17h logged</span></div><span class="text-cream-600 text-xs">Apr 4, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Finished designing the case, and edited the PCB a bit so it has nicer dimensions.</p>
+<p><img alt="Cover Pic" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775283161084-1ncmmh.png"></p>
+<p>Wrote the firmware for the digital clock, will test after components come.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775283179847-f0os6j.png"></p>
+<p>Researched a bit about where to 3D print from. Still need to decide what services to hire for it to finish the BOM.</p>
+<p>Added all the files I need to the github repo.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775283209453-b2tg9i.png"></p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-purple-100 border border-yellow-500 text-purple-700">DESIGN</span><span class="text-brown-800 text-sm">0.75h logged</span></div><span class="text-cream-600 text-xs">Apr 4, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Realised I forgot to account for the width of the TM1637. Had to redesign the case with greater width and height.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775241259096-p53gcx.png"></p>
+<p>Put everything together to see what else I'll need to work on. Need to include screw bosses for the battery holder and pcb.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775241303121-bxmg9k.png"></p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-purple-100 border border-yellow-500 text-purple-700">DESIGN</span><span class="text-brown-800 text-sm">2.92h logged</span></div><span class="text-cream-600 text-xs">Apr 3, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>Realised that old design was a bit ugly.</p>
+<p>Thought of using JST connectors to connect from the PCB to the 7-segment display and the battery to save space.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775229769172-wmf9bt.png"></p>
+<p>Built a box with some columns for screws.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775229787823-nqer3i.png"></p>
+<p>Will finish assembly and write code tomorrow.</p></div></div></div></div><div class="relative pl-12"><div class="absolute left-0 top-0"><div class="w-8 h-8 flex items-center justify-center flex-shrink-0 bg-blue-500/20 border border-blue-500"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-blue-600"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div></div><div class="bg-cream-100 border border-cream-400 p-4"><div class="flex items-center justify-between mb-2"><div class="flex items-center gap-2"><img alt="" class="w-6 h-6 flex-shrink-0 border-2 border-orange-500" src="./Digital Clock by ngyuheng08 _ Stasis_files/10616994667137_b2e77b8d1aaecae50661_original.png"><span class="text-brown-800 text-sm font-medium">ngyuheng08</span><span class="text-cream-600 text-sm">added to the journal</span><span class="px-2 py-0.5 text-xs uppercase bg-purple-100 border border-yellow-500 text-purple-700">DESIGN</span><span class="text-brown-800 text-sm">3.9h logged</span></div><span class="text-cream-600 text-xs">Apr 3, 2026</span></div><div class="wmde-markdown-var [&amp;_.wmde-markdown]:!bg-transparent [&amp;_.wmde-markdown]:!text-brown-800 [&amp;_.wmde-markdown]:!text-sm [&amp;_.wmde-markdown]:!font-[inherit] [&amp;_.wmde-markdown_img]:max-h-64 [&amp;_.wmde-markdown_img]:border [&amp;_.wmde-markdown_img]:border-cream-400 [&amp;_.wmde-markdown_img]:my-2 [&amp;_.wmde-markdown_p]:my-1" data-color-mode="light"><div class="wmde-markdown wmde-markdown-color "><p>DId a bit of research into what I need for a digital clock.</p>
+<p>Designed the PCB for the simple digital clock.</p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775203569621-0cicux.png"></p>
+<p><img alt="image" src="./Digital Clock by ngyuheng08 _ Stasis_files/1775203607222-2zj93a.png"></p></div></div></div></div></div></div></div></div></div></div><canvas class="fixed top-0 left-0 w-full h-full pointer-events-none z-[9999] opacity-20" aria-hidden="true" role="presentation" width="2400" height="1138"></canvas><!--/$--><div style="z-index:999999999;" aria-hidden="true" class="jsx-4bd38c405d8b550c fixed inset-0 pointer-events-none"></div>
+<next-route-announcer style="position: absolute;"><template shadowrootmode="open"><div aria-live="assertive" id="__next-route-announcer__" role="alert" style="position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;">Digital Clock by ngyuheng08 | Stasis</div></template></next-route-announcer><div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] flex flex-col items-center gap-2 pointer-events-none" aria-live="polite" aria-atomic="true"></div></body></html>

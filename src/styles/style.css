@@ -35,9 +35,9 @@
     :root {
         --font-size: calc(8px + 1.5vw);
         --header-padding: 10px 5%;
-        --header-content-width: 200%;
-        --nav-display: none;
-        --navbar-justify: center;
+        --header-content-width: auto;
+        --nav-display: flex;
+        --navbar-justify: space-between;
     }
 }
 
@@ -81,6 +81,12 @@ body {
 
 p {
     line-height: 1.75;
+    white-space: pre-line;
+    text-align: justify;
+}
+
+li {
+    text-align: justify;
 }
 
 header {
@@ -119,6 +125,14 @@ header {
     gap: 0.5em;
 }
 
+nav {
+    position: relative;
+}
+
+.mobile-menu-toggle {
+    display: none;
+}
+
 .nav-button img {
     height: 1em;
     width: 1em;
@@ -149,14 +163,26 @@ header {
 }
 
 section {
-    scroll-margin-top: 50px;
+    scroll-margin-top: 0px;
+    height: calc(100vh - 83px);
+}
+
+.navigation-content {
+    position: relative;
+    width: 100%;
+    padding: 50px 5%;
+}
+
+.navigation {
+    height: auto;
+    min-height: calc(100vh - 83px);
 }
 
 .hero {
     text-align: center;
-    padding: 50px 0;
+    padding: 50px 0 0 0 ;
     position: relative;
-    height: calc(100vh - 90px);
+    height: calc(100vh - 83px);
     scroll-margin-top: 80px;
 }
 
@@ -179,6 +205,7 @@ section {
     font-size: 1.25rem;
     color: var(--font-secondary-color);
     margin: 0;
+    text-align: center;
 }
 
 .hero-content div {
@@ -269,12 +296,74 @@ a:hover {
     margin: 0 5%;
 }
 
+.navigation-content .navigation-subtitle,
+.navigation-content .card > p {
+    text-align: center;
+}
+
+.navigation-content .navigation-image-subtitle {
+    margin: 8px 0 0;
+    color: var(--font-secondary-color);
+    font-size: 0.75rem;
+    text-align: center;
+}
+
 .content-section h2 {
     margin-top: 0;
 }
 
 .research {
     background: var(--secondary-background);
+}
+
+.about {
+    min-height: calc(100vh - 83px);
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+.about > .content-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 5%;
+}
+
+.about > .content-section > h1 {
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: var(--font-semi-bold);
+}
+
+.about-hero-content {
+    display: grid;
+    grid-template-columns: minmax(260px, 380px) minmax(320px, 1fr);
+    align-items: center;
+    gap: 64px;
+}
+
+.about-hero-image {
+    width: 100%;
+    max-height: 500px;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: var(--secondary-background);
+}
+
+.about-hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.about-hero-text p {
+    margin: 0;
+    color: var(--font-secondary-color);
+    font-size: 0.875rem;
 }
 
 .row {
@@ -298,6 +387,32 @@ a:hover {
     transition: transform 0.3s;
 }
 
+.project-card {
+    min-width: 0;
+}
+
+.project-model-viewer {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.project-image-container {
+    width: 100%;
+    max-width: 420px;
+    height: 250px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 .card h2 {
     font-size: 0.875rem;
     margin: 0;
@@ -318,7 +433,50 @@ a:hover {
 .project-title {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
+}
+
+.project-redirect {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    opacity: 1;
+    cursor: pointer;
+}
+
+.project-redirect:hover {
+    background: transparent;
+}
+
+.project-redirect:disabled {
+    cursor: default;
+}
+
+.project-redirect img {
+    width: 20px;
+    height: 20px;
+}
+
+.card .project-model-subtitle {
+    margin: 8px 0;
+    color: var(--font-secondary-color);
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.card .project-image-subtitle {
+    margin: 8px 0;
+    color: var(--font-secondary-color);
+    font-size: 0.75rem;
+    text-align: center;
 }
 
 .badge {
@@ -343,4 +501,276 @@ footer {
 footer p {
     margin: 0;
     font-size: 0.75rem;
+}
+
+@media (max-width: 767px) {
+    nav {
+        display: flex;
+        align-items: center;
+    }
+
+    .header-content {
+        flex: 0 1 auto;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        border: 0;
+        color: var(--font-color);
+    }
+
+    .mobile-menu-toggle span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+
+    .nav-content {
+        position: absolute;
+        top: calc(100% + 8px);
+        right: 0;
+        z-index: 1;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        min-width: 190px;
+        max-width: calc(100vw - 10%);
+        padding: 8px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: var(--background);
+        box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+    }
+
+    .nav-content.is-open {
+        display: flex;
+    }
+
+    .nav-content .nav-button {
+        justify-content: flex-start;
+        width: 100%;
+    }
+
+    .about {
+        min-height: calc(100vh - 69px);
+    }
+
+    .about > .content-section {
+        padding: 40px 6%;
+    }
+
+    .about > .content-section > h1 {
+        margin-bottom: 24px;
+    }
+
+    .about-hero-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-hero-image {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .about-hero-text {
+        text-align: left;
+    }
+}
+
+
+/* Markdown layout */
+.markdown-section {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 5%;
+    color: var(--font-color);
+}
+
+.markdown-section img {
+    display: block;
+    max-width: 100%;
+    max-height: 600px;
+    height: auto;
+    margin: 24px auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.markdown-section p:has(> img + img) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.markdown-section p:has(> img + img) > img {
+    width: auto;
+    height: 300px;
+    max-width: calc((100% - 16px) / 2);
+    margin: 24px 0;
+    object-fit: contain;
+}
+
+/* Main heading - matches engineering page */
+.markdown-section > h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: var(--font-weight);
+    margin-bottom: 5px;
+}
+
+/* Markdown subheadings */
+.markdown-section h2 {
+    font-size: 1.5rem;
+    font-weight: var(--font-semi-bold);
+    margin-top: 32px;
+    margin-bottom: 12px;
+}
+
+.markdown-section h3 {
+    font-size: 1.25rem;
+    font-weight: var(--font-semi-bold);
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+.markdown-section h4 {
+    font-size: 1.1rem;
+    font-weight: var(--font-semi-bold);
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.markdown-section h5 {
+    font-size: 1rem;
+    font-weight: var(--font-semi-bold);
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+.markdown-section h6 {
+    font-size: 0.9rem;
+    font-weight: var(--font-semi-bold);
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+/* ================================
+   Markdown Tables
+================================ */
+
+.markdown-section {
+    overflow-wrap: break-word;
+}
+
+/* Table wrapper */
+.markdown-section table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 24px 0;
+    font-size: 0.875rem;
+    background: var(--background);
+}
+
+/* Table header */
+.markdown-section thead {
+    background: var(--secondary-background);
+}
+
+.markdown-section th {
+    color: var(--font-color);
+    font-weight: var(--font-bold);
+    text-align: left;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Table cells */
+.markdown-section td {
+    color: var(--font-secondary-color);
+    font-weight: var(--font-weight);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    line-height: 1.6;
+}
+
+/* Vertical borders */
+.markdown-section th:not(:last-child),
+.markdown-section td:not(:last-child) {
+    border-right: 1px solid var(--border);
+}
+
+/* Alternating row backgrounds */
+.markdown-section tbody tr:nth-child(even) {
+    background: var(--secondary-background);
+}
+
+/* Remove bottom border from final row */
+.markdown-section tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hover effect */
+.markdown-section tbody tr {
+    transition: background 0.2s ease;
+}
+
+.markdown-section tbody tr:hover {
+    background: var(--secondary-background);
+}
+
+/* Bold text inside tables */
+.markdown-section td strong {
+    color: var(--font-color);
+    font-weight: var(--font-bold);
+}
+
+/* Links inside tables */
+.markdown-section td a {
+    color: var(--font-color);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+    .markdown-section table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .markdown-section th,
+    .markdown-section td {
+        padding: 10px 12px;
+    }
 }
